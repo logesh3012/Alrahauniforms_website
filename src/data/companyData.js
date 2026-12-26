@@ -1,3 +1,4 @@
+import logoImg from '../assets/logo.png';
 import hero1 from '../assets/hero-1.jpg';
 import hero2 from '../assets/hero-2.jpg';
 import hero3 from '../assets/hero-3.jpg';
@@ -5,36 +6,49 @@ import hero4 from '../assets/hero-4.jpg';
 import hero5 from '../assets/hero-5.jpg';
 import studioImg from '../assets/studio.jpg';
 import productCorporate from '../assets/product-1.jpg';
-import productBatches from '../assets/product-2.jpg';
+import productEmbroidery from '../assets/product-2.jpg';
 import productHospitality from '../assets/product-hospitality.jpg';
 import productMedical from '../assets/product-medical.jpg';
 import productSchool from '../assets/product-school.jpg';
 import productIndustrial from '../assets/product-industrial.jpg';
+import pdfDtf from '../assets/pdf-dtf.jpg';
+import pdfClients from '../assets/pdf-clients.jpg';
+import pdfThreads from '../assets/pdf-threads.jpg';
 
 /**
- * Company Profile Data — Strictly extracted from the 12-page
- * NEW AL RAHA Uniforms (AL RAHA SILK SCREEN TRADING LLC) PDF.
+ * Company Profile Data for alrahauniforms
+ * Extracted directly from the company profile PDF + verified contact details.
  */
 
 export const companyInfo = {
-  name: 'NEW AL RAHA Uniforms',
-  arabicName: 'نيو الراحة يونيورمس',
-  shortName: 'NEW AL RAHA Uniforms',
+  logo: logoImg,
+  name: 'alrahauniforms',
+  shortName: 'alrahauniforms',
   legalName: 'AL RAHA SILK SCREEN TRADING LLC',
   tagline: 'Experience The Best',
   description:
-    'NEW AL RAHA uniform industry with over 22 years of quality experience established in the Middle East. One of the leading manufacturers and suppliers of uniforms and protective work wear, providing Silk Screening, Computerized Embroidery, and DTF Printing.',
+    'alrahauniforms is a uniform industry with over 22 years of quality experience established in the Middle East — leading manufacturers and suppliers of uniforms and protective work wear, providing Silk Screening, Computerized Embroidery, and DTF Printing.',
   address: 'New Industrial Area 2, P.O. Box: 2749',
   cityCountry: 'Ajman - UAE',
   phone: '+971 55 947 3665',
-  secondaryPhone: '+971 54 712 8606',
+  phones: [
+    '+971 55 947 3665',
+    '+971 54 712 8606',
+    '+971 6 526 6029',
+  ],
   whatsappNumber: '971559473665',
-  email: 'udhayas63@gmail.com',
-  secondaryEmail: 'ganeshram1515@gmail.com',
+  email: 'info@newalrahauniforms.com',
+  emails: [
+    'info@newalrahauniforms.com',
+    'Ganeshram@newalrahauniforms.com',
+    'udhayas63@gmail.com',
+    'ganeshram1515@gmail.com',
+  ],
   website: 'www.alrahauniforms.com',
   mapEmbedUrl:
     'https://www.google.com/maps?q=New+Industrial+Area+2+Ajman+UAE&output=embed',
   socialHandle: 'AL RAHA SILK SCREEN TRADING LLC',
+  clientsSheetImage: pdfClients,
 };
 
 export const navLinks = [
@@ -42,7 +56,7 @@ export const navLinks = [
   { id: 'about', label: 'About Us' },
   { id: 'services', label: 'Services' },
   { id: 'products', label: 'Products' },
-  { id: 'projects', label: 'Categories' },
+  { id: 'clients', label: 'Our Clients' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'contact', label: 'Contact' },
 ];
@@ -51,56 +65,56 @@ export const heroSlides = [
   {
     id: 1,
     image: hero1,
-    alt: 'Corporate, medical, hospitality, and industrial uniforms by NEW AL RAHA Uniforms',
-    eyebrow: 'Over 22 Years in the Middle East',
+    alt: 'alrahauniforms multi-sector uniforms and garment stitching',
+    eyebrow: 'alrahauniforms • Over 22 Years in the Middle East',
     headline: 'Leading Manufacturers & Suppliers of Uniforms and Protective Work Wear',
     description:
-      'NEW AL RAHA Uniforms offers Corporate Wears, Hotels & Restaurants Uniform, Hospitality Uniform, Medical Uniform, School Uniform, Industrial Uniform, and Security Uniforms manufactured in our Ajman factory.',
+      'Extensive range of Corporate Wears, Hotels & Restaurants Uniform, Hospitality Uniform, Medical Uniform, School Uniform, Industrial Uniform, and Security Uniforms manufactured in our Ajman factory.',
     primaryCta: { label: 'Explore Our Company', target: '#about' },
     secondaryCta: { label: 'Our Services', target: '#services' },
   },
   {
     id: 2,
     image: hero2,
-    alt: 'Hotel and hospitality uniforms including vest coat, shirts, chef jackets, and aprons',
-    eyebrow: 'Hotel & Hospitality Uniform',
-    headline: 'Uniforms for Hotels, Restaurants & Hospitality Teams',
+    alt: 'Corporate Wear uniform team from alrahauniforms company profile',
+    eyebrow: 'Corporate Wear',
+    headline: 'Custom Designed Corporate Uniforms for Your Business',
     description:
-      'Complete hospitality uniform range covering Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
-    primaryCta: { label: 'Explore Products', target: '#products' },
+      'Tailored Suiting & Shirting, Formal Trousers, Skirts, and Polo T Shirts manufactured in-house with 100% defect-free Quality Control.',
+    primaryCta: { label: 'View Products', target: '#products' },
     secondaryCta: { label: 'Contact Us', target: '#contact' },
   },
   {
     id: 3,
     image: hero3,
-    alt: 'Industrial protective uniforms and security uniforms',
-    eyebrow: 'Industrial & Security Uniform',
-    headline: 'Custom-Made Industrial & Security Uniforms',
+    alt: 'Hotel and Hospitality Uniform team from alrahauniforms company profile',
+    eyebrow: 'Hotel & Hospitality Uniform',
+    headline: 'Complete Hospitality & Kitchen Uniform Solutions',
     description:
-      'Coverall, Safety Jackets, Boiler Suit, Oil and Waterproof Suit, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, Viper Security Jacket, and Security Accessories.',
+      'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform designed for hotels, restaurants, and hospitality teams.',
     primaryCta: { label: 'View Products', target: '#products' },
-    secondaryCta: { label: 'Our Services', target: '#services' },
+    secondaryCta: { label: 'Contact Us', target: '#contact' },
   },
   {
     id: 4,
     image: hero4,
-    alt: 'Silk screen printing, computerized embroidery, and DTF printing facility',
-    eyebrow: 'Branding & Printing Services',
-    headline: 'Silk Screen Printing, Computerized Embroidery & DTF Printing',
+    alt: 'Industrial and Security Uniform personnel from alrahauniforms company profile',
+    eyebrow: 'Industrial & Security Uniform',
+    headline: 'Custom Made Industrial & Security Uniforms',
     description:
-      'In-house embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day alongside silk screening.',
-    primaryCta: { label: 'Our Services', target: '#services' },
-    secondaryCta: { label: 'Contact Us', target: '#contact' },
+      'Coverall, Safety Jackets, Boiler Suit, Oil and Waterproof Suit, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, Viper Security Jacket & Security Accessories.',
+    primaryCta: { label: 'View Products', target: '#products' },
+    secondaryCta: { label: 'Our Services', target: '#services' },
   },
   {
     id: 5,
     image: hero5,
-    alt: 'NEW AL RAHA Uniforms factory in Ajman, UAE',
-    eyebrow: 'Ajman Factory • 25,000–50,000 Pcs / Month',
-    headline: 'In-House Manufacturing & 100% Defect-Free Quality Control',
+    alt: 'Computerized embroidery machines from alrahauniforms company profile',
+    eyebrow: 'In-House Ajman Factory',
+    headline: 'Silk Screen Printing, Computerized Embroidery & DTF Printing',
     description:
-      'Factory in Ajman with manpower of 25 and monthly production capacity of about 25,000–50,000 pieces—delivering on time and avoiding delays from merely importing products.',
-    primaryCta: { label: 'Explore Our Company', target: '#about' },
+      'Embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day, plus monthly garment production of 25,000–50,000 pieces.',
+    primaryCta: { label: 'Our Services', target: '#services' },
     secondaryCta: { label: 'Contact Us', target: '#contact' },
   },
 ];
@@ -109,15 +123,15 @@ export const aboutData = {
   eyebrow: 'We Are • Experience The Best',
   title: 'Over 22 Years of Quality Experience in the Middle East',
   intro:
-    'NEW AL RAHA uniform industry is a leading manufacturer and supplier of uniforms and protective work wear established in the Middle East.',
+    'alrahauniforms is one of the leading manufacturers and suppliers of uniforms and protective work wear in the Middle East.',
   background:
     'We offer an extensive range of work wear covering Corporate Wears, Hotels & Restaurants Uniform, Hospitality Uniform, Medical Uniform, School Uniform, Industrial Uniform, and Security Uniforms. We specialize in custom-designed uniforms for all types of business manufactured in our own factory, and also provide Silk Screening, Embroidery & DTF Printing.',
   image: studioImg,
-  imageAlt: 'NEW AL RAHA Uniforms design and pattern studio',
+  imageAlt: 'alrahauniforms team and garment production operations',
   mission:
-    'Our Quality Control team closely inspects each semi-finished and finished product, ensuring that only 100% defect-free products reach you. Technically qualified staff oversee every stage of production, and we never compromise Quality for Quantity.',
+    'Our Quality Control team closely inspects each semi-finished and finished product, ensuring that only 100% defect-free products reach you. We have technically qualified staff at every stage of production and have never compromised Quality for Quantity.',
   vision:
-    'By manufacturing in our own Ajman factory, we provide the best possible service, deliver goods on time, and avoid the lengthy delays that can occur by merely importing products.',
+    'By manufacturing in our own Ajman factory, we provide the best possible service, take utmost care to deliver goods on time, and avoid the lengthy delays that can occur by merely importing products.',
   coreValues: [
     {
       title: '100% Defect-Free Products',
@@ -132,19 +146,19 @@ export const aboutData = {
     {
       title: 'Technically Qualified Staff',
       description:
-        'Qualified staff at every stage of production to ensure the best possible product.',
+        'Qualified staff at every stage of production to get the best possible product.',
     },
     {
-      title: 'Quality & On-Time Delivery',
+      title: 'On-Time Delivery',
       description:
-        'We have never compromised Quality for Quantity and take utmost care to deliver goods on time.',
+        'We have never compromised Quality for Quantity and deliver goods on time.',
     },
   ],
   achievements: [
     {
       year: 'Ajman Factory',
       title: 'Manpower of 25',
-      detail: 'In-house factory located in New Industrial Area 2, Ajman - UAE.',
+      detail: 'In-house factory in New Industrial Area 2, Ajman - UAE.',
     },
     {
       year: 'Monthly Production',
@@ -154,12 +168,12 @@ export const aboutData = {
     {
       year: 'Embroidery Machines',
       title: '1,000 Pcs / Day',
-      detail: 'In-house computerized embroidery machines making 1,000 pcs per day.',
+      detail: 'Embroidery machines with capacity of making 1,000 pcs per day.',
     },
     {
       year: 'Printing Machines',
       title: '1,500 Pcs / Day',
-      detail: 'In-house silk screening, printing, and DTF printing capacity of 1,500 pcs per day.',
+      detail: 'Printing machines with capacity of printing 1,500 pcs per day, plus silk screening.',
     },
   ],
   manufacturingFlow: [
@@ -188,15 +202,10 @@ export const servicesData = [
     badge: 'Uniforms',
     title: 'Corporate Wears',
     description:
-      'Custom designed corporate uniforms covering Suiting & Shirting, Trousers, Skirts, and Polo T Shirts.',
+      'Custom designed corporate uniforms covering Suiting & Shirting, Trousers, Skirts, and Polo T Shirt.',
     fullDescription:
-      'Custom designed Corporate Wears manufactured in our Ajman factory with Quality Control inspection at every stage.',
-    highlights: [
-      'Suiting & Shirting',
-      'Trousers',
-      'Skirts',
-      'Polo T Shirt',
-    ],
+      'Corporate Wears manufactured in our Ajman factory with Quality Control inspection at semi-finished and finished stages.',
+    highlights: ['Suiting & Shirting', 'Trousers', 'Skirts', 'Polo T Shirt'],
   },
   {
     id: 'srv-2',
@@ -206,7 +215,7 @@ export const servicesData = [
     description:
       'Hotels & Restaurants and Hospitality uniforms including Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
     fullDescription:
-      'Extensive range of Hotels & Restaurants and Hospitality uniforms manufactured in-house for kitchen and staff teams.',
+      'Complete Hotel Uniform and Hospitality Uniform range manufactured in our Ajman factory.',
     highlights: [
       'Vest Coat & Shirts',
       'Chef Caps & Chef Jackets',
@@ -222,13 +231,8 @@ export const servicesData = [
     description:
       'Medical uniforms covering Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
     fullDescription:
-      'Manufactured in our Ajman factory with semi-finished and finished quality control inspection to ensure 100% defect-free medical uniforms.',
-    highlights: [
-      'Scrub Suit',
-      'Nurse Uniform',
-      'Lab Coat',
-      'Patient Uniform',
-    ],
+      'Medical Uniform range inspected at every production stage to ensure 100% defect-free quality.',
+    highlights: ['Scrub Suit', 'Nurse Uniform', 'Lab Coat', 'Patient Uniform'],
   },
   {
     id: 'srv-4',
@@ -236,15 +240,10 @@ export const servicesData = [
     badge: 'Uniforms',
     title: 'School Uniform',
     description:
-      'School uniforms covering Polo Shirts, Blazers, Trousers, Shorts, and Skirts.',
+      "School uniforms covering Polo's Shirts, Blazers, Trouser, Shorts & Skirts.",
     fullDescription:
-      'Complete School Uniform manufacturing including Polo Shirts, Blazers, Trousers, Shorts & Skirts.',
-    highlights: [
-      "Polo's Shirts & Blazers",
-      'Trouser',
-      'Shorts & Skirts',
-      'Custom Designed School Uniforms',
-    ],
+      "Custom designed School Uniform manufacturing including Polo's Shirts - Blazers and Trouser - Shorts & Skirts.",
+    highlights: ["Polo's Shirts", 'Blazers', 'Trouser', 'Shorts & Skirts'],
   },
   {
     id: 'srv-5',
@@ -252,12 +251,12 @@ export const servicesData = [
     badge: 'Workwear & Security',
     title: 'Industrial & Security Uniform',
     description:
-      'Custom made industrial uniforms for women & men and security uniforms with full safety and security accessories.',
+      'We provide custom made industrial uniforms for women & men and complete security uniforms with security accessories.',
     fullDescription:
-      'We provide custom made industrial uniforms for women & men alongside Security Uniforms and security accessories.',
+      'Industrial Uniform and Security Uniform manufacturing covering protective coveralls, safety accessories, pilot shirts, and Viper security jackets.',
     highlights: [
-      'Coverall, Boiler Suit & Oil and Waterproof Suit',
-      'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Socks & Belt',
+      'Coverall, Red Coverall, Boiler Suit & Oil and Waterproof Suit',
+      'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks & Safety Belt',
       'Pilot Shirt, Security Shirt, Trouser & Security Vest',
       'Viper Security Jacket & Security Accessories',
     ],
@@ -265,49 +264,56 @@ export const servicesData = [
   {
     id: 'srv-6',
     icon: 'Cpu',
-    badge: 'Branding & Print',
+    badge: '1,000–1,500 / Day',
     title: 'Silk Screen Printing, Computerized Embroidery & DTF Printing',
     description:
-      'In-house Silk Screen Printing (1,500 pcs/day), Computerized Embroidery (1,000 pcs/day), and DTF Printing.',
+      'Embroidery machines making 1,000 pcs per day and printing machines printing 1,500 pcs per day, plus silk screening and DTF printing.',
     fullDescription:
-      'In-house embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day, plus silk screening and DTF printing.',
+      'In-house Silk Screen Printing, Computerized Embroidery, and DTF Printing for corporate apparel, caps, aprons, safety vests, and patches.',
     highlights: [
       'Silk Screen Printing',
       'Computerized Embroidery (1,000 pcs/day)',
-      'DTF Printing',
       'Printing Machines (1,500 pcs/day)',
+      'DTF Printing',
     ],
   },
+];
+
+export const productCategories = [
+  'All',
+  'Corporate Wear',
+  'Hotel & Hospitality',
+  'Medical Uniform',
+  'School Uniform',
+  'Industrial & Security',
+  'Embroidery & Printing',
 ];
 
 export const productsData = [
   {
     id: 'prod-1',
+    category: 'Corporate Wear',
     badge: 'Corporate Wear',
     title: 'Corporate Wear',
     subtitle: 'Suiting & Shirting • Trousers • Skirts • Polo T Shirt',
     image: productCorporate,
     description:
-      'Corporate Wear range covering Suiting & Shirting, Trousers, Skirts, and Polo T Shirts.',
+      'Suiting & Shirting, Trousers, Skirts, and Polo T Shirt.',
     fullDescription:
-      'Custom designed Corporate Wear manufactured in our Ajman factory, inspected for 100% defect-free quality.',
-    highlights: [
-      'Suiting & Shirting',
-      'Trousers',
-      'Skirts',
-      'Polo T Shirt',
-    ],
+      'Custom designed Corporate Wear manufactured in our Ajman factory with 100% defect-free inspection.',
+    highlights: ['Suiting & Shirting', 'Trousers', 'Skirts', 'Polo T Shirt'],
   },
   {
     id: 'prod-2',
-    badge: 'Hospitality',
+    category: 'Hotel & Hospitality',
+    badge: 'Hotel & Hospitality',
     title: 'Hotel & Hospitality Uniform',
-    subtitle: 'Vest Coat • Chef Jackets • Staff Uniform',
+    subtitle: 'Vest Coat • Shirts • Chef Caps • Chef Jackets • Chef Trouser • Apron • Staff Uniform',
     image: productHospitality,
     description:
-      'Hotel & Hospitality Uniform covering Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
+      'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
     fullDescription:
-      'Manufactured in our Ajman factory covering front-of-house, kitchen, and staff uniform items.',
+      'Hotels & Restaurants Uniform and Hospitality Uniform range manufactured in-house.',
     highlights: [
       'Vest Coat & Shirts',
       'Chef Caps & Chef Jackets',
@@ -317,48 +323,41 @@ export const productsData = [
   },
   {
     id: 'prod-3',
-    badge: 'Medical',
+    category: 'Medical Uniform',
+    badge: 'Medical Uniform',
     title: 'Medical Uniform',
     subtitle: 'Scrub Suit • Nurse Uniform • Lab Coat • Patient Uniform',
     image: productMedical,
     description:
-      'Medical Uniform range covering Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
+      'Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
     fullDescription:
-      'Medical Uniform items manufactured under strict Quality Control checks on semi-finished and finished garments.',
-    highlights: [
-      'Scrub Suit',
-      'Nurse Uniform',
-      'Lab Coat',
-      'Patient Uniform',
-    ],
+      'Medical Uniform range inspected at semi-finished and finished stages for 100% defect-free quality.',
+    highlights: ['Scrub Suit', 'Nurse Uniform', 'Lab Coat', 'Patient Uniform'],
   },
   {
     id: 'prod-4',
-    badge: 'School',
+    category: 'School Uniform',
+    badge: 'School Uniform',
     title: 'School Uniform',
     subtitle: "Polo's Shirts - Blazers • Trouser - Shorts & Skirts",
     image: productSchool,
     description:
-      "School Uniform range covering Polo's Shirts, Blazers, Trousers, Shorts & Skirts.",
+      "Polo's Shirts - Blazers, Trouser - Shorts & Skirts.",
     fullDescription:
-      'Custom manufactured School Uniform sets inspected at every production stage.',
-    highlights: [
-      "Polo's Shirts",
-      'Blazers',
-      'Trouser',
-      'Shorts & Skirts',
-    ],
+      'Custom manufactured School Uniform sets inspected at every stage of production.',
+    highlights: ["Polo's Shirts", 'Blazers', 'Trouser', 'Shorts & Skirts'],
   },
   {
     id: 'prod-5',
+    category: 'Industrial & Security',
     badge: 'Industrial & Security',
     title: 'Industrial & Security Uniform',
-    subtitle: 'Custom Made for Women & Men • Security Accessories',
+    subtitle: 'Custom Made Industrial Uniforms for Women & Men • Security Accessories',
     image: productIndustrial,
     description:
       'Coverall, Safety Jackets, Red Coverall, Boiler Suit, Oil and Waterproof Suit, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, Viper Security Jacket & Security Accessories.',
     fullDescription:
-      'We provide custom made industrial uniforms for women & men and complete security uniforms with security accessories.',
+      'We provide custom made industrial uniforms for women & men and security uniforms with security accessories.',
     highlights: [
       'Coverall, Red Coverall, Boiler Suit & Oil and Waterproof Suit',
       'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks & Safety Belt',
@@ -368,19 +367,38 @@ export const productsData = [
   },
   {
     id: 'prod-6',
-    badge: 'Embroidery & Printing',
-    title: 'Computerized Embroidery, Screen & DTF Printing',
+    category: 'Embroidery & Printing',
+    badge: 'Embroidery & Screen Printing',
+    title: 'Computerized Embroidery & Screen Printing',
     subtitle: '1,000 Pcs/Day Embroidery • 1,500 Pcs/Day Printing',
-    image: hero4,
+    image: productEmbroidery,
     description:
-      'In-house Computerized Embroidery, Silk Screen Printing, and DTF Printing for uniforms, caps, vests, aprons, bags, and patches.',
+      'Computerized Embroidery, Screen Printing, and custom patches on polos, caps, aprons, safety vests, and bags.',
     fullDescription:
-      'We have embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day, plus silk screening and DTF printing.',
+      'In-house embroidery machines with capacity of making 1,000 pcs per day and printing machines having capacity of printing 1,500 pcs per day.',
     highlights: [
       'Computerized Embroidery (1,000 pcs/day)',
-      'Silk Screen Printing (1,500 pcs/day)',
+      'Screen Printing (1,500 pcs/day)',
+      'Custom Caps, Polos, Vests & Aprons',
+      'Embroidered Badges & Patches',
+    ],
+  },
+  {
+    id: 'prod-7',
+    category: 'Embroidery & Printing',
+    badge: 'DTF Printing',
+    title: 'DTF Printing & Custom Apparel Printing',
+    subtitle: 'In-House DTF Printing Equipment',
+    image: pdfDtf,
+    description:
+      'In-house DTF Printing alongside Silk Screening and Computerized Embroidery.',
+    fullDescription:
+      'Direct-to-Film (DTF) printing equipment in our Ajman facility supporting fast custom uniform branding.',
+    highlights: [
       'DTF Printing',
-      'Custom Caps, Patches, Aprons & Vests',
+      'Silk Screening',
+      'Printing Machines (1,500 pcs/day)',
+      'Custom Apparel Graphics',
     ],
   },
 ];
@@ -389,7 +407,7 @@ export const whyChooseUsData = {
   eyebrow: 'In-House Capacity & Quality Control',
   title: 'Over 22 Years Experience & Ajman In-House Factory',
   subtitle:
-    'Factory in Ajman with manpower of 25, monthly production capacity of 25,000–50,000 pieces, and Quality Control at every production stage.',
+    'Factory in Ajman with manpower of 25, monthly production capacity of about 25,000–50,000 pieces, and Quality Control at every stage.',
   strengths: [
     {
       icon: 'Clock',
@@ -424,127 +442,6 @@ export const whyChooseUsData = {
   ],
 };
 
-export const projectCategories = [
-  'All',
-  'Corporate Wear',
-  'Hotel & Hospitality',
-  'Medical Uniform',
-  'School Uniform',
-  'Industrial & Security',
-];
-
-export const projectsData = [
-  {
-    id: 'proj-1',
-    category: 'Corporate Wear',
-    badge: 'Corporate Wear',
-    title: 'Corporate Wear',
-    subtitle: 'NEW AL RAHA Uniforms',
-    image: productCorporate,
-    description:
-      'Suiting & Shirting, Trousers, Skirts, and Polo T Shirts.',
-    fullDescription:
-      'Custom designed Corporate Wears manufactured in our Ajman factory.',
-    highlights: [
-      'Suiting & Shirting',
-      'Trousers',
-      'Skirts',
-      'Polo T Shirt',
-    ],
-  },
-  {
-    id: 'proj-2',
-    category: 'Hotel & Hospitality',
-    badge: 'Hotel & Hospitality Uniform',
-    title: 'Hotel & Hospitality Uniform',
-    subtitle: 'NEW AL RAHA Uniforms',
-    image: hero2,
-    description:
-      'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
-    fullDescription:
-      'Hotels & Restaurants Uniform and Hospitality Uniform range manufactured in our factory.',
-    highlights: [
-      'Vest Coat & Shirts',
-      'Chef Caps & Chef Jackets',
-      'Chef Trouser & Apron',
-      'Staff Uniform',
-    ],
-  },
-  {
-    id: 'proj-3',
-    category: 'Medical Uniform',
-    badge: 'Medical Uniform',
-    title: 'Medical Uniform',
-    subtitle: 'NEW AL RAHA Uniforms',
-    image: productMedical,
-    description:
-      'Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
-    fullDescription:
-      'Medical Uniform range inspected at semi-finished and finished stages for 100% defect-free quality.',
-    highlights: [
-      'Scrub Suit',
-      'Nurse Uniform',
-      'Lab Coat',
-      'Patient Uniform',
-    ],
-  },
-  {
-    id: 'proj-4',
-    category: 'School Uniform',
-    badge: 'School Uniform',
-    title: 'School Uniform',
-    subtitle: 'NEW AL RAHA Uniforms',
-    image: productSchool,
-    description:
-      "Polo's Shirts - Blazers, Trouser - Shorts & Skirts.",
-    fullDescription:
-      'School Uniform collection manufactured in our Ajman factory.',
-    highlights: [
-      "Polo's Shirts",
-      'Blazers',
-      'Trouser',
-      'Shorts & Skirts',
-    ],
-  },
-  {
-    id: 'proj-5',
-    category: 'Industrial & Security',
-    badge: 'Industrial & Security Uniform',
-    title: 'Industrial & Security Uniform',
-    subtitle: 'NEW AL RAHA Uniforms',
-    image: hero3,
-    description:
-      'Custom made industrial uniforms for women & men and security uniforms with security accessories.',
-    fullDescription:
-      'Industrial Uniform and Security Uniform items including Coverall, Boiler Suit, Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, and Viper Security Jacket.',
-    highlights: [
-      'Coverall, Red Coverall, Boiler Suit & Oil and Waterproof Suit',
-      'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks & Safety Belt',
-      'Pilot Shirt, Security Shirt, Trouser & Security Vest',
-      'Viper Security Jacket & Security Accessories',
-    ],
-  },
-  {
-    id: 'proj-6',
-    category: 'Corporate Wear',
-    badge: 'Embroidery & Printing',
-    title: 'Computerized Embroidery & Screen Printing',
-    subtitle: 'NEW AL RAHA Uniforms',
-    image: hero4,
-    description:
-      'Silk Screen Printing, Computerized Embroidery (1,000 pcs/day), Printing Machines (1,500 pcs/day), and DTF Printing.',
-    fullDescription:
-      'In-house Silk Screening, Computerized Embroidery, and DTF Printing services.',
-    highlights: [
-      'Computerized Embroidery (1,000 pcs/day)',
-      'Printing Machines (1,500 pcs/day)',
-      'Silk Screen Printing',
-      'DTF Printing',
-    ],
-  },
-];
-
-// Client names exactly from Page 11 ("Our Clients") of the PDF
 export const clientsList = [
   'NESTO',
   'al dhafra paper manufacturing',
@@ -572,85 +469,121 @@ export const galleryImages = [
   {
     id: 'g-1',
     src: hero1,
-    title: 'NEW AL RAHA Uniforms',
-    category: 'Overview',
-    caption: 'Corporate, Hospitality, Medical, School, Industrial & Security Uniforms.',
+    isCatalogSheet: false,
+    title: 'Multi-Sector Uniforms & Stitching',
+    category: 'alrahauniforms',
+    caption: 'Corporate, Medical, Hospitality, Industrial & Security Uniforms.',
   },
   {
     id: 'g-2',
     src: hero2,
-    title: 'Hotel & Hospitality Uniform',
-    category: 'Hospitality',
-    caption: 'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron & Staff Uniform.',
+    isCatalogSheet: false,
+    title: 'Corporate Wear Team',
+    category: 'Corporate Wear',
+    caption: 'Tailored corporate uniforms from our company profile.',
   },
   {
     id: 'g-3',
     src: hero3,
-    title: 'Industrial & Security Uniform',
-    category: 'Industrial & Security',
-    caption: 'Custom made industrial uniforms for women & men and security uniforms.',
+    isCatalogSheet: false,
+    title: 'Hotel & Hospitality Team',
+    category: 'Hospitality',
+    caption: 'Chef jackets, vest coats, dress shirts, and hospitality staff attire.',
   },
   {
     id: 'g-4',
     src: hero4,
-    title: 'Silk Screen, Embroidery & DTF Printing',
-    category: 'Printing & Embroidery',
-    caption: '1,000 pcs/day embroidery capacity & 1,500 pcs/day printing capacity.',
+    isCatalogSheet: false,
+    title: 'Industrial & Safety Engineers',
+    category: 'Industrial',
+    caption: 'High-visibility safety jackets and hard hats.',
   },
   {
     id: 'g-5',
     src: hero5,
-    title: 'Ajman Factory',
-    category: 'In-House Capacity',
-    caption: 'Factory in Ajman with manpower of 25 and 25,000–50,000 pieces monthly capacity.',
+    isCatalogSheet: false,
+    title: 'Computerized Embroidery Machines',
+    category: 'Embroidery',
+    caption: 'Multi-head embroidery machines with 1,000 pcs/day capacity.',
   },
   {
     id: 'g-6',
-    src: productHospitality,
-    title: 'Chef Jackets, Vest Coats & Aprons',
-    category: 'Hospitality',
-    caption: 'Chef Jackets, Chef Caps, Chef Trouser, Vest Coat, Shirts & Apron.',
+    src: pdfDtf,
+    isCatalogSheet: true,
+    title: 'DTF & Apparel Printing Machine',
+    category: 'Printing',
+    caption: 'DTF printing and apparel printing capacity of 1,500 pcs/day.',
   },
   {
     id: 'g-7',
-    src: productMedical,
-    title: 'Medical Uniform',
-    category: 'Medical',
-    caption: 'Scrub Suit, Nurse Uniform, Lab Coat & Patient Uniform.',
+    src: studioImg,
+    isCatalogSheet: false,
+    title: 'alrahauniforms Team',
+    category: 'Company',
+    caption: 'Ajman factory with manpower of 25 and 25,000–50,000 pcs monthly output.',
   },
   {
     id: 'g-8',
-    src: productSchool,
-    title: 'School Uniform',
-    category: 'School',
-    caption: "Polo's Shirts, Blazers, Trouser, Shorts & Skirts.",
+    src: pdfThreads,
+    isCatalogSheet: false,
+    title: 'Tailoring Threads & Cutting',
+    category: 'Manufacturing',
+    caption: 'In-house cutting, sewing, and finishing materials.',
   },
   {
     id: 'g-9',
-    src: productIndustrial,
-    title: 'Industrial Uniform & Safety Gear',
-    category: 'Industrial',
-    caption: 'Coverall, Boiler Suit, Safety Jackets, Safety Vest, Safety Hat & Safety Shoes.',
-  },
-  {
-    id: 'g-10',
     src: productCorporate,
-    title: 'Corporate Wear',
-    category: 'Corporate',
+    isCatalogSheet: true,
+    title: 'Corporate Wear Catalogue',
+    category: 'Catalogue',
     caption: 'Suiting & Shirting, Trousers, Skirts & Polo T Shirt.',
   },
   {
+    id: 'g-10',
+    src: productHospitality,
+    isCatalogSheet: true,
+    title: 'Hotel & Hospitality Catalogue',
+    category: 'Catalogue',
+    caption: 'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron & Staff Uniform.',
+  },
+  {
     id: 'g-11',
-    src: studioImg,
-    title: 'Design & Pattern Making',
-    category: 'Manufacturing Flow',
-    caption: 'Design, Pattern Making, Fit Sample Making, Grading & Marker Making.',
+    src: productMedical,
+    isCatalogSheet: true,
+    title: 'Medical Uniform Catalogue',
+    category: 'Catalogue',
+    caption: 'Scrub Suit, Nurse Uniform, Lab Coat & Patient Uniform.',
   },
   {
     id: 'g-12',
-    src: productBatches,
-    title: 'Cutting Parts Sorting & Packing',
-    category: 'Manufacturing Flow',
-    caption: 'Cutting Parts Sorting or Bundling, Sewing, Inspection & Packing.',
+    src: productSchool,
+    isCatalogSheet: true,
+    title: 'School Uniform Catalogue',
+    category: 'Catalogue',
+    caption: "Polo's Shirts - Blazers, Trouser - Shorts & Skirts.",
+  },
+  {
+    id: 'g-13',
+    src: productIndustrial,
+    isCatalogSheet: true,
+    title: 'Industrial & Security Catalogue',
+    category: 'Catalogue',
+    caption: 'Coveralls, Boiler Suits, Safety Gear, Pilot Shirts & Security Uniforms.',
+  },
+  {
+    id: 'g-14',
+    src: productEmbroidery,
+    isCatalogSheet: true,
+    title: 'Embroidery & Screen Printing Samples',
+    category: 'Catalogue',
+    caption: 'Embroidered polos, caps, patches, aprons, vests & screen printing.',
+  },
+  {
+    id: 'g-15',
+    src: pdfClients,
+    isCatalogSheet: true,
+    title: 'Our Clients',
+    category: 'Clients',
+    caption: 'Client logos featured in the company profile.',
   },
 ];

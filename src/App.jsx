@@ -7,7 +7,6 @@ import AboutSection from './components/AboutSection';
 import ServicesSection from './components/ServicesSection';
 import ProductsSection from './components/ProductsSection';
 import WhyChooseUs from './components/WhyChooseUs';
-import ProjectsSection from './components/ProjectsSection';
 import TestimonialsSection from './components/TestimonialsSection';
 import GallerySection from './components/GallerySection';
 import ContactSection from './components/ContactSection';
@@ -78,7 +77,6 @@ export default function App() {
         <ServicesSection onSelectService={setSelectedItem} />
         <ProductsSection onSelectProduct={setSelectedItem} />
         <WhyChooseUs />
-        <ProjectsSection onSelectProject={setSelectedItem} />
         <TestimonialsSection />
         <GallerySection />
         <ContactSection prefillSubject={prefillSubject} />

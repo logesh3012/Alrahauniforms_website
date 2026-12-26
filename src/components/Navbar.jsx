@@ -47,9 +47,11 @@ export default function Navbar({ activeSection, onNavigate }) {
             }}
             className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-lg"
           >
-            <div className="h-11 w-11 rounded-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center shadow-md shadow-orange-600/25 border-2 border-white/90 group-hover:scale-105 transition-transform shrink-0">
-              <span className="text-white font-extrabold text-sm tracking-tighter">RS</span>
-            </div>
+            <img
+              src={companyInfo.logo}
+              alt={`${companyInfo.name} Logo`}
+              className="h-11 w-11 sm:h-12 sm:w-12 rounded-full object-contain drop-shadow-sm group-hover:scale-105 transition-transform shrink-0"
+            />
             <div className="flex flex-col">
               <span
                 className={`text-sm sm:text-base font-extrabold tracking-tight leading-none transition-colors ${
@@ -63,7 +65,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                   isScrolled || mobileOpen ? 'text-orange-600' : 'text-amber-300'
                 }`}
               >
-                {companyInfo.arabicName} • {companyInfo.tagline}
+                {companyInfo.tagline}
               </span>
             </div>
           </a>

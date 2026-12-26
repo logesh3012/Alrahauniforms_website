@@ -44,13 +44,12 @@ export default function DetailModal({ item, onClose, onInquire }) {
         </button>
 
         {item.image && (
-          <div className="relative h-56 sm:h-72 w-full overflow-hidden bg-slate-100">
+          <div className="relative h-72 sm:h-96 w-full overflow-hidden bg-white border-b border-slate-100 p-3">
             <img
               src={item.image}
               alt={item.title}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
             {item.badge && (
               <span className="absolute bottom-4 left-6 px-3 py-1 rounded-full text-xs font-semibold bg-orange-600 text-white shadow">
                 {item.badge}

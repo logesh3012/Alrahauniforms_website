@@ -111,7 +111,7 @@ export default function HeroSlideshow({ onNavigate }) {
               src={slide.image}
               alt={slide.alt}
               loading={index === 0 ? 'eager' : 'lazy'}
-              className={`w-full h-full object-cover object-center ${isActive ? 'animate-ken-burns' : ''
+              className={`w-full h-full object-cover object-top ${isActive ? 'animate-ken-burns' : ''
                 }`}
             />
             {/* Multi-stop dark overlay for strong text readability */}

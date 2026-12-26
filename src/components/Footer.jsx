@@ -26,15 +26,17 @@ export default function Footer({ onNavigate }) {
               }}
               className="inline-flex items-center gap-3"
             >
-              <div className="h-11 w-11 rounded-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center border-2 border-white/80 shrink-0">
-                <span className="text-white font-extrabold text-sm tracking-tighter">RS</span>
-              </div>
+              <img
+                src={companyInfo.logo}
+                alt={`${companyInfo.name} Logo`}
+                className="h-12 w-12 rounded-full object-contain drop-shadow-sm shrink-0"
+              />
               <div>
                 <span className="text-lg font-bold text-white block leading-none">
                   {companyInfo.name}
                 </span>
                 <span className="text-xs text-amber-400 block mt-1">
-                  {companyInfo.arabicName} • {companyInfo.legalName}
+                  {companyInfo.legalName}
                 </span>
               </div>
             </a>
@@ -119,35 +121,29 @@ export default function Footer({ onNavigate }) {
               <li className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-orange-500 shrink-0 mt-1" />
                 <div className="space-y-1">
-                  <a
-                    href={`tel:${companyInfo.phone.replace(/[^+\d]/g, '')}`}
-                    className="hover:text-white transition-colors block"
-                  >
-                    {companyInfo.phone}
-                  </a>
-                  <a
-                    href={`tel:${companyInfo.secondaryPhone.replace(/[^+\d]/g, '')}`}
-                    className="hover:text-white transition-colors block"
-                  >
-                    {companyInfo.secondaryPhone}
-                  </a>
+                  {companyInfo.phones.map((phoneNumber) => (
+                    <a
+                      key={phoneNumber}
+                      href={`tel:${phoneNumber.replace(/[^+\d]/g, '')}`}
+                      className="hover:text-white transition-colors block"
+                    >
+                      {phoneNumber}
+                    </a>
+                  ))}
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-orange-500 shrink-0 mt-1" />
                 <div className="space-y-1">
-                  <a
-                    href={`mailto:${companyInfo.email}`}
-                    className="hover:text-white transition-colors block break-all"
-                  >
-                    {companyInfo.email}
-                  </a>
-                  <a
-                    href={`mailto:${companyInfo.secondaryEmail}`}
-                    className="hover:text-white transition-colors block break-all"
-                  >
-                    {companyInfo.secondaryEmail}
-                  </a>
+                  {companyInfo.emails.map((emailAddress) => (
+                    <a
+                      key={emailAddress}
+                      href={`mailto:${emailAddress}`}
+                      className="hover:text-white transition-colors block break-all"
+                    >
+                      {emailAddress}
+                    </a>
+                  ))}
                 </div>
               </li>
               <li className="flex items-center gap-3">

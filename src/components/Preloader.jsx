@@ -21,19 +21,22 @@ export default function Preloader() {
   return (
     <div
       aria-hidden="true"
-      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-slate-950 transition-opacity duration-500 ${phase === 'fading' ? 'opacity-0 pointer-events-none' : 'opacity-100'
-        }`}
+      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-slate-950 transition-opacity duration-500 ${
+        phase === 'fading' ? 'opacity-0 pointer-events-none' : 'opacity-100'
+      }`}
     >
       <div className="flex items-center gap-3.5 mb-5">
-        <div className="h-12 w-12 rounded-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center shadow-lg shadow-orange-600/30 border-2 border-white/80 animate-pulse">
-          <span className="text-white font-extrabold text-sm tracking-tighter">RS</span>
-        </div>
+        <img
+          src={companyInfo.logo}
+          alt={`${companyInfo.name} Logo`}
+          className="h-14 w-14 rounded-full object-contain shadow-lg shadow-orange-600/30 animate-pulse shrink-0"
+        />
         <div>
           <span className="text-xl font-bold tracking-tight text-white block leading-tight">
             {companyInfo.name}
           </span>
           <span className="text-xs text-orange-300 font-medium">
-            {companyInfo.arabicName} • {companyInfo.tagline}
+            {companyInfo.tagline}
           </span>
         </div>
       </div>

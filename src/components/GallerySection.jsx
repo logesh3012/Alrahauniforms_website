@@ -47,28 +47,31 @@ export default function GallerySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Visual Gallery"
-          title="Uniform Collections, Factory Lines & Branding Studio"
-          subtitle="Select any photograph to open the full-resolution lightbox viewer with keyboard and touch navigation."
+          title="Company Profile Images & Uniform Catalogue"
+          subtitle="Images extracted directly from the company profile. Select any image to expand it in the lightbox viewer."
         />
 
         <div
           ref={gridRef}
-          className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 ${
-            gridVisible ? 'reveal-visible' : 'reveal-hidden'
-          }`}
+          className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 ${gridVisible ? 'reveal-visible' : 'reveal-hidden'
+            }`}
         >
           {galleryImages.map((item, idx) => (
             <button
               key={item.id}
               type="button"
               onClick={() => setSelectedIdx(idx)}
-              className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-600"
+              className={`group relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-600 ${
+                item.isCatalogSheet ? 'bg-white p-1.5' : 'bg-slate-200'
+              }`}
             >
               <img
                 src={item.src}
                 alt={item.title}
                 loading="lazy"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                className={`w-full h-full group-hover:scale-105 transition-transform duration-500 ${
+                  item.isCatalogSheet ? 'object-contain' : 'object-cover object-top'
+                }`}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/15 to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
 

@@ -88,8 +88,8 @@ export default function ContactSection({ prefillSubject }) {
       >
         <SectionHeader
           eyebrow="Contact Us"
-          title="Connect With NEW AL RAHA Uniforms — Ajman, UAE"
-          subtitle="Request a quotation for custom Corporate, Hospitality, Medical, School, Industrial, or Security uniforms, Silk Screen Printing, Computerized Embroidery, and DTF Printing."
+          title={`Connect With ${companyInfo.name} — Ajman, UAE`}
+          subtitle="Request a quotation for Corporate, Hotel & Hospitality, Medical, School, Industrial, or Security uniforms, Silk Screen Printing, Computerized Embroidery, and DTF Printing."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
@@ -99,7 +99,7 @@ export default function ContactSection({ prefillSubject }) {
               <div>
                 <h3 className="text-xl font-bold mb-1">{companyInfo.name}</h3>
                 <p className="text-xs font-medium text-amber-300">
-                  {companyInfo.arabicName} • {companyInfo.legalName}
+                  {companyInfo.legalName}
                 </p>
               </div>
 
@@ -129,18 +129,15 @@ export default function ContactSection({ prefillSubject }) {
                       Phone &amp; WhatsApp
                     </p>
                     <div className="space-y-1 mt-0.5">
-                      <a
-                        href={`tel:${companyInfo.phone.replace(/[^+\d]/g, '')}`}
-                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block"
-                      >
-                        {companyInfo.phone}
-                      </a>
-                      <a
-                        href={`tel:${companyInfo.secondaryPhone.replace(/[^+\d]/g, '')}`}
-                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block"
-                      >
-                        {companyInfo.secondaryPhone}
-                      </a>
+                      {companyInfo.phones.map((phoneNumber) => (
+                        <a
+                          key={phoneNumber}
+                          href={`tel:${phoneNumber.replace(/[^+\d]/g, '')}`}
+                          className="text-sm text-slate-100 hover:text-amber-300 transition-colors block"
+                        >
+                          {phoneNumber}
+                        </a>
+                      ))}
                     </div>
                   </div>
                 </div>
@@ -154,18 +151,15 @@ export default function ContactSection({ prefillSubject }) {
                       Official Emails
                     </p>
                     <div className="space-y-1 mt-0.5">
-                      <a
-                        href={`mailto:${companyInfo.email}`}
-                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block break-all"
-                      >
-                        {companyInfo.email}
-                      </a>
-                      <a
-                        href={`mailto:${companyInfo.secondaryEmail}`}
-                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block break-all"
-                      >
-                        {companyInfo.secondaryEmail}
-                      </a>
+                      {companyInfo.emails.map((emailAddress) => (
+                        <a
+                          key={emailAddress}
+                          href={`mailto:${emailAddress}`}
+                          className="text-sm text-slate-100 hover:text-amber-300 transition-colors block break-all"
+                        >
+                          {emailAddress}
+                        </a>
+                      ))}
                     </div>
                   </div>
                 </div>
@@ -223,7 +217,7 @@ export default function ContactSection({ prefillSubject }) {
             {/* Google Maps Integration (Ajman Industrial Area 2) */}
             <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 h-60">
               <iframe
-                title="NEW AL RAHA Uniforms Location Map - New Industrial Area 2, Ajman, UAE"
+                title={`${companyInfo.name} Location Map - New Industrial Area 2, Ajman, UAE`}
                 src={companyInfo.mapEmbedUrl}
                 className="w-full h-full border-0"
                 loading="lazy"
@@ -255,7 +249,9 @@ export default function ContactSection({ prefillSubject }) {
                 </p>
                 <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
                   <a
-                    href={`mailto:${companyInfo.email}?cc=${companyInfo.secondaryEmail}&subject=${encodeURIComponent(
+                    href={`mailto:${companyInfo.email}?cc=${encodeURIComponent(
+                      companyInfo.emails.filter((e) => e !== companyInfo.email).join(',')
+                    )}&subject=${encodeURIComponent(
                       formData.subject
                     )}&body=${encodeURIComponent(
                       `Name: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email}\n\n${formData.message}`

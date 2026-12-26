@@ -30,7 +30,7 @@ export default function AboutSection() {
                 src={aboutData.image}
                 alt={aboutData.imageAlt}
                 loading="lazy"
-                className="w-full h-72 sm:h-96 lg:h-[430px] object-cover"
+                className="w-full h-72 sm:h-96 lg:h-[430px] object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 text-white">
